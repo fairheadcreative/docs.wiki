@@ -24,9 +24,9 @@ This will prevent merge commits, merge conflicts, and a messy commit history. Be
 Merge commits occur when Git takes the progress of two commit histories and combines them into one history. These commits are unreadable, and unactionable. Other commits are readable and understandable.  
 To minimize the chance of merge commits, make sure your branch is always up to date and rebase for upstream changes frequently (check the rebasing section below for more on this).
 * **Provide clear commit messages.**  
-Whenever appropriate, use `git commit` instead of `git commit -m <message>`, to open up an editor for more thorough commit messages. Commit messages should be structured like this:  
-    `Git commit title message`  
-    `Description of the problem this commit solves.`  
+Whenever appropriate, use `git commit` instead of `git commit -m <message>`, to open up an editor for more thorough commit messages. Commit messages should be structured like [this](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html):  
+    `Git commit title message (50 chars or less)`  
+    `Description of the problem this commit solves. (Wrap at ~72 chars)`  
     `Description of the changes made to solve this problem.`
 * **Remove merged branches.**  
 Remove feature branches after they've been successfully merged. Remember to delete locally and remotely.  
