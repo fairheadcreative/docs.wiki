@@ -1,5 +1,3 @@
-> [Docs](Home) ▸ [Git](Git) ▸ **Discussing Code**
-
 # Git: Discussing Code
 
 ## In general
