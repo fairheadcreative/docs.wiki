@@ -1,5 +1,3 @@
-# Git: Discussing Code
-
 ## In general
 
 * Code isn't always black and white. Discuss opinions, decide quickly upon acceptable patterns, and keep moving.
