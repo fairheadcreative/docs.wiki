@@ -45,7 +45,7 @@ Use our [discussing code doc](https://github.com/fairheadcreative/docs/wiki/Git:
 * **Commit changes to the same branch.**  
 Any changes required during review should be committed into the same branch, either by the original author or the reviewer. Be sure to test everything as thoroughly as if it was your own.
 * **Merge when ready.**  
-When everything's good to go, go ahead and merge it right in, then delete the feature branches like we mentioned above.
+When everything's good to go, go ahead and merge it right in, then delete the feature branches like we mentioned above. Only the code author should merge - reviewers should comment with their approval for merging, but never merge on behalf of the code author.
 
 ## Releases
 
