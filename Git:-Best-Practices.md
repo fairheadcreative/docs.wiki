@@ -46,3 +46,12 @@ Use our [discussing code doc](https://github.com/fairheadcreative/docs/wiki/Git:
 Any changes required during review should be committed into the same branch, either by the original author or the reviewer. Be sure to test everything as thoroughly as if it was your own.
 * **Merge when ready.**  
 When everything's good to go, go ahead and merge it right in, then delete the feature branches like we mentioned above.
+
+## Releases
+
+* **Create a 'release' after each new feature.**  
+  * If the new feature is minor addition to an existing feature, make a 'patch' release. e.g. 1.0.0 => 1.0.1.  
+  * If the new feature is a totally new feature, make a 'minor' release. e.g. 1.0.0 => 1.1.0.  
+  * If the new feature is a non-backwards-compatible overhaul, make a 'major' release. e.g. 1.0.0 => 2.0.0.
+* **Don't modify releases.**  
+When a release is out, it's out. Don't modify or alter the history of code that belongs to a 'release'. Instead, patch the release as appropriate, e.g. 2.0.1.
