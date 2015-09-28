@@ -41,7 +41,7 @@ Be careful when altering history. You've seen *Dr. Who*, right?
 * **Use Pull Requests.**  
 Use [GitHub's pull request](https://help.github.com/articles/using-pull-requests/) functionality to get code reviewed by peers.
 * **Discuss committed code.**  
-Use our discussing code doc for more on this.
+Use our [discussing code doc](Git:-Discussing-Code) for more on this.
 * **Commit changes to the same branch.**  
 Any changes required during review should be committed into the same branch, either by the original author or the reviewer. Be sure to test everything as thoroughly as if it was your own.
 * **Merge when ready.**  
